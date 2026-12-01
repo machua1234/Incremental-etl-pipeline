@@ -1,0 +1,2 @@
+# No third-party dependencies: the pipeline uses only the Python standard library
+# (csv, json, logging, datetime, pathlib). Requires Python 3.9+.

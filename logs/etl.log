@@ -1,0 +1,24 @@
+2026-12-01 21:56:52 INFO  Run started
+2026-12-01 21:56:52 INFO  Existing rows loaded: 20
+2026-12-01 21:56:52 INFO  Batch BATCH-2026-10-21-01: 17 records read
+2026-12-01 21:56:52 WARNING Invalid record MP-50023: amount_kes must be a number, got '3,450.00'
+2026-12-01 21:56:52 WARNING Invalid record 9: transaction_id is missing or empty
+2026-12-01 21:56:52 WARNING Invalid record MP-50026: amount_kes must be positive, got -350.0
+2026-12-01 21:56:52 INFO  New: 6 | Updated: 3 | Duplicates: 5 | Invalid: 3
+2026-12-01 21:56:52 INFO  Rows after load: 26
+2026-12-01 21:56:52 INFO  Run finished in 0.01s
+2026-12-01 21:56:57 INFO  Run started
+2026-12-01 21:56:57 INFO  Existing rows loaded: 26
+2026-12-01 21:56:57 INFO  Batch BATCH-2026-10-21-01 already processed - skipping
+2026-12-01 21:56:57 INFO  New: 0 | Updated: 0 | Duplicates: 0 | Invalid: 0
+2026-12-01 21:56:57 INFO  Rows after load: 26
+2026-12-01 21:56:57 INFO  Run finished in 0.00s
+2026-12-01 21:56:57 INFO  Run started
+2026-12-01 21:56:57 INFO  Existing rows loaded: 26
+2026-12-01 21:56:57 INFO  Batch BATCH-2026-10-21-01: 17 records read
+2026-12-01 21:56:57 WARNING Invalid record MP-50023: amount_kes must be a number, got '3,450.00'
+2026-12-01 21:56:57 WARNING Invalid record 9: transaction_id is missing or empty
+2026-12-01 21:56:57 WARNING Invalid record MP-50026: amount_kes must be positive, got -350.0
+2026-12-01 21:56:57 INFO  New: 0 | Updated: 0 | Duplicates: 14 | Invalid: 3
+2026-12-01 21:56:57 INFO  Rows after load: 26
+2026-12-01 21:56:57 INFO  Run finished in 0.01s
